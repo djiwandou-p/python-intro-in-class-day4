@@ -1,0 +1,2 @@
+# Tidak ada dependency eksternal.
+# Python standard library sudah cukup untuk latihan ini.
